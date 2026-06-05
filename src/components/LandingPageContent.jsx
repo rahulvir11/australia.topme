@@ -18,11 +18,13 @@ export default function LandingPageContent() {
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [selectedPlan, setSelectedPlan] = useState(null);
   const pricingRef = useRef(null);
+  
   const serviceTypes = {
     web: "Website Development",
     seo: "SEO Services",
     copy: "Copywriting",
   };
+
   const [formData, setFormData] = useState({
     company_name: "",
     email: "",
@@ -31,7 +33,9 @@ export default function LandingPageContent() {
     service_type: "Website Development",
     meta_data: {},
   });
+
   const handleFormChange = (e) => {
+
     const { name, value } = e.target;
     if (name === "service_type") {
       setFormData((prev) => ({
@@ -47,6 +51,7 @@ export default function LandingPageContent() {
       setFormData((prev) => ({ ...prev, [name]: value }));
     }
   };
+
   const scrollToPricing = useCallback(() => {
     pricingRef.current?.scrollIntoView({ behavior: "smooth" });
   }, []);

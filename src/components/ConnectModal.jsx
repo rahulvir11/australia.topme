@@ -29,7 +29,7 @@ export default function ConnectModal({
     e.preventDefault();
     const { company_name, email, phone } = formData;
     if (company_name && email && phone) {
-      const res = fetch("https://topme.in/api/inquiry", {
+      const res = fetch("https://api.achhesir.com/v1/inquiries", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(formData),

@@ -27,7 +27,7 @@ export default function Navbar({ onConnectClick }) {
               .getElementById("pricing")
               ?.scrollIntoView({ behavior: "smooth" })
           }
-          className="text-white font-extrabold py-2  rounded-full text-sm shadow-lg transition-all duration-300 inline-flex items-center gap-1.5 cursor-pointer border-none"
+          className="text-white font-extrabold py-2 rounded-full text-sm shadow-lg transition-all duration-300 inline-flex items-center gap-1.5 cursor-pointer border-none"
         >
           Pricing
         </button>
